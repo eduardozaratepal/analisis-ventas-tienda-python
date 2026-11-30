@@ -1,0 +1,9 @@
+# Archivos temporales de Jupyter y Python
+.ipynb_checkpoints/
+__pycache__/
+
+# Archivo generado al ejecutar el notebook
+ventas_limpias.csv
+
+# Credenciales (nunca subirlas)
+.env
